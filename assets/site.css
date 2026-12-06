@@ -141,3 +141,10 @@ h3 { font-size: 1.35rem; font-weight: 600; margin: 0 0 0.35rem; color: var(--ink
 	.hero-grid { grid-template-columns: 1fr; }
 	.hero-logo { order: -1; width: 10rem; }
 }
+.showcase { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem 3rem; align-items: center; }
+.showcase img { border-radius: 0.8rem; border: 3px solid var(--ink); width: 100%; }
+.showcase p { max-width: var(--measure); }
+.showcase ul { padding-left: 1.3rem; }
+.showcase li { margin-bottom: 0.4rem; }
+.note { color: var(--muted); font-size: 1rem; }
+@media (max-width: 48rem) { .showcase { grid-template-columns: 1fr; } }
