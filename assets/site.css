@@ -19,7 +19,7 @@
 	--frost: #d7e7f6;
 	--gold: #f2b632;     /* the drawn path */
 	--berry: #d23b3b;
-	--pine: #2c7a57;
+	--pine: #436a41;   /* the logo green */
 	--text: #1d2747;
 	--muted: #4a5578;
 	--measure: 36rem;
@@ -57,7 +57,7 @@ a:hover { color: var(--berry); }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 0.6rem; color: var(--snow); text-decoration: none; font-family: var(--display); font-size: 1.6rem; line-height: 1; }
 .brand:hover { color: var(--gold); }
-.brand svg { width: 2.4rem; height: 2.4rem; flex: none; }
+.brand img { width: 3rem; height: auto; flex: none; }
 .site-nav { display: flex; gap: 1.4rem; font-weight: 500; }
 .site-nav a { color: var(--frost); text-decoration: none; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--gold); }
@@ -135,3 +135,9 @@ h3 { font-size: 1.35rem; font-weight: 600; margin: 0 0 0.35rem; color: var(--ink
 .two-col ul { padding-left: 1.3rem; margin: 0; }
 .two-col li { margin-bottom: 0.4rem; }
 .page-title { font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.1; color: var(--ink); margin: 0; }
+.hero-grid { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem 3rem; }
+.hero-logo { width: clamp(12rem, 24vw, 19rem); }
+@media (max-width: 40rem) {
+	.hero-grid { grid-template-columns: 1fr; }
+	.hero-logo { order: -1; width: 10rem; }
+}
